@@ -1,0 +1,201 @@
+{
+  "name": "B2B SaaS Activation - Obsidian Cobalt",
+  "dataColors": [
+    "#4F6BED",
+    "#6E7A8A",
+    "#3B5BDB",
+    "#8B9BB0",
+    "#748FFC",
+    "#495057"
+  ],
+  "background": "#181A20",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#4F6BED",
+  "good": "#4F6BED",
+  "neutral": "#6E7A8A",
+  "bad": "#6E7A8A",
+  "maximum": "#4F6BED",
+  "center": "#94A3B8",
+  "minimum": "#6E7A8A",
+  "null": "#6E7A8A",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 14,
+      "color": "#FFFFFF"
+    },
+    "callout": {
+      "fontFace": "Segoe UI",
+      "fontSize": 36,
+      "color": "#FFFFFF"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "fontSize": 12,
+      "color": "#FFFFFF"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#94A3B8"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#22252E" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#343846" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "fontSize": 13,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "subTitle": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#94A3B8" } },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "visualHeader": [
+          {
+            "background": { "solid": { "color": "#22252E" } },
+            "foreground": { "solid": { "color": "#FFFFFF" } }
+          }
+        ]
+      }
+    },
+    "barChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI",
+            "titleText": ""
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#94A3B8" } },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI",
+            "titleText": "",
+            "gridlineShow": false
+          }
+        ],
+        "labels": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI",
+            "position": "InsideEnd"
+          }
+        ],
+        "legend": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI",
+            "titleText": ""
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#94A3B8" } },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI",
+            "titleText": "",
+            "gridlineShow": false
+          }
+        ],
+        "labels": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI",
+            "position": "InsideTop"
+          }
+        ],
+        "legend": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "value": [
+          {
+            "fontSize": 36,
+            "fontFamily": "Segoe UI",
+            "color": { "solid": { "color": "#FFFFFF" } }
+          }
+        ],
+        "label": [
+          {
+            "fontSize": 11,
+            "fontFamily": "Segoe UI",
+            "color": { "solid": { "color": "#94A3B8" } }
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#343846" } },
+            "radius": 16
+          }
+        ],
+        "items": [
+          {
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "background": { "solid": { "color": "#22252E" } },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    }
+  }
+}
