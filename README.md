@@ -4,6 +4,8 @@
 
 ---
 
+![B2B SaaS CRM 30-Day Account Activation Dashboard](assets/dashboard_overview.png)
+
 ## Project Overview
 
 How effectively are new customers reaching their first meaningful product milestone after signing up for a B2B SaaS CRM platform?
