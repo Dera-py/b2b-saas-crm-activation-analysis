@@ -23,7 +23,7 @@ For a B2B SaaS company, acquiring new accounts is only part of the growth equati
 This project was built to answer five core questions:
 
 - What proportion of tenure-eligible accounts successfully activate within 30 days?
-- Which acquisition channels drive stronger or weaker activation relative to the overall benchmark?
+- Which acquisition channels are associated with higher or lower activation relative to the overall benchmark?
 - How does activation performance differ across company size tiers (Small, Mid-Market, Enterprise)?
 - Are activation patterns consistent across industries and countries?
 - Which segments and non-activated account pools warrant immediate investigation?
@@ -37,7 +37,7 @@ This project was built to answer five core questions:
 3. Measure overall baseline activation performance across eligible accounts.
 4. Segment activation performance across acquisition channel, company size, industry, and country.
 5. Highlight percentage-point spreads, benchmark comparisons, and volume-versus-rate dynamics.
-6. Translate findings into practical SQL diagnostics and full-telemetry product recommendations.
+6. Translate findings into recommendations, separating what can be investigated with the current account-level data from what requires richer event or billing data.
 
 ---
 
@@ -88,7 +88,7 @@ Completing only one of the two actions does not satisfy the activation definitio
 | **Eligible Accounts** | **1,193** | `30+` days observable tenure (denominator for activation rate) |
 | **Not Eligible Accounts** | **57** | `< 30` days observable tenure (retained for full funnel visibility) |
 
-$$\text{30-Day Activation Rate} = \frac{\text{Activated Accounts}}{\text{Eligible Accounts}} = \frac{447}{1,193} = 37.47\%$$
+**30-Day Activation Rate** = Activated Accounts ÷ Eligible Accounts = 447 ÷ 1,193 = **37.47%**
 
 ---
 
@@ -130,7 +130,7 @@ $$\text{30-Day Activation Rate} = \frac{\text{Activated Accounts}}{\text{Eligibl
 | **Paid Search** | 278 | 90 | **32.37%** | -5.10 pp |
 | **Outbound** | 266 | 76 | **28.57%** | -8.90 pp |
 
-- **Takeaway:** **Referral** (`45.56%`) and **Organic** (`41.90%`) have higher observed activation rates than the `37.47%` baseline, whereas **Paid Search** (`32.37%`) and **Outbound** (`28.57%`) trail significantly—creating a **16.99 percentage-point** spread between highest and lowest channels.
+- **Takeaway:** **Referral** (`45.56%`) and **Organic** (`41.90%`) have higher observed activation rates than the `37.47%` baseline, whereas **Paid Search** (`32.37%`) and **Outbound** (`28.57%`) trail the benchmark—creating a **16.99 percentage-point** spread between highest and lowest channels.
 
 ### 2. Company Size (Spread: `15.01 pp`)
 
@@ -140,7 +140,7 @@ $$\text{30-Day Activation Rate} = \frac{\text{Activated Accounts}}{\text{Eligibl
 | **Mid-Market** | 337 | 101 | **29.97%** | 22.6% |
 | **Enterprise** | 130 | 36 | **27.69%** | 8.1% |
 
-- **Takeaway:** **Small** accounts lead in both activation rate (**`42.70%`**) and activation volume (**`310` of `447`**, or **`69.4%`** of all activated accounts), while **Mid-Market** (`29.97%`) and **Enterprise** (`27.69%`) fall well below benchmark—a **15.01 percentage-point** spread highlighting a clear **volume vs. rate paradox**. This pattern may warrant further investigation into onboarding complexity or longer setup cycles for larger organizations.
+- **Takeaway:** **Small** accounts have the highest activation rate (**`42.70%`**) and the most activations (**`310` of `447`**, **`69.4%`**). They also hold the largest pool of non-activated eligible accounts (**`416` of `746`**, **`55.8%`**), because they make up **`60.9%`** of eligible accounts. **Mid-Market** (`29.97%`) and **Enterprise** (`27.69%`) fall well below the benchmark and together account for **`39.1%`** of eligible accounts but only **`30.6%`** of activations. Rate and volume point to different priorities, so both should be read together. Whether onboarding complexity or setup cycles explain the gap would need further investigation.
 
 ### 3. Industry (Spread: `14.98 pp`)
 
@@ -171,7 +171,7 @@ $$\text{30-Day Activation Rate} = \frac{\text{Activated Accounts}}{\text{Eligibl
 ## Business Recommendations
 
 1. **Investigate Mid-Market and Enterprise Onboarding:** Evaluate whether multi-stakeholder workflows, data import friction, or longer setup cycles explain why Mid-Market (`29.97%`) and Enterprise (`27.69%`) lag Small accounts (`42.70%`), and test tailored onboarding support or extended evaluation windows.
-2. **Audit Acquisition Quality & Expectation Alignment:** Examine why **Referral** (`45.56%`) and **Organic** (`41.90%`) convert at much higher rates than **Paid Search** (`32.37%`) and **Outbound** (`28.57%`) to refine targeting, messaging, and post-signup expectation setting.
+2. **Audit Acquisition Quality & Expectation Alignment:** Examine why **Referral** (`45.56%`) and **Organic** (`41.90%`) show higher activation rates than than **Paid Search** (`32.37%`) and **Outbound** (`28.57%`) to refine targeting, messaging, and post-signup expectation setting.
 3. **Decompose the 746 Non-Activated Journeys:** Break down non-activated eligible accounts into:
    - Accounts that completed **neither** `Create Lead` nor `Update Deal Stage`
    - Accounts that completed **`Create Lead` only** (without `Update Deal Stage`)
